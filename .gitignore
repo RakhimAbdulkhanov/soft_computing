@@ -1,0 +1,10 @@
+plots/
+temp_plots/
+code_screenshots/
+build_report.py
+*.docx
+conspect.*
+__pycache__/
+*.pyc
+.idea/
+.vscode/
