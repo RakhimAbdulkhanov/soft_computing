@@ -3,7 +3,8 @@ temp_plots/
 code_screenshots/
 build_report.py
 *.docx
-conspect.*
+*conspect*
+guides/
 __pycache__/
 *.pyc
 .idea/
