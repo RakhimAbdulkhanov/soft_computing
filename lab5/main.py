@@ -163,7 +163,7 @@ def main():
     draw_heatmap(fig, axes[1, 0], Q2, labels_2, "Робочий колектив: вихідне Q")
     draw_heatmap(fig, axes[1, 1], closures[1], labels_2, f"Робочий колектив: замикання Q* (Q^{powers[1]})")
     plt.suptitle("Ефективність комунікації до та після транзитивного замикання")
-    plt.tight_layout()
+    plt.tight_layout(rect=[0, 0, 1, 0.95])
 
     # порівняння ключових показників обох груп
     metric_names = ["Середня в Q", "Середня в Q*", "Мін. зв'язок у Q*"]

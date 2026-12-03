@@ -143,40 +143,7 @@ def main():
         fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
 
     plt.suptitle("Результати композиції нечітких відношень S і Q")
-    plt.tight_layout()
-
-    # порівняння найвищої оцінки кожного претендента за двома методами
-    best_scores_mm = []
-    best_scores_mp = []
-    for k in range(len(candidates)):
-        best_scores_mm.append(np.max(R_maxmin[:, k]))
-        best_scores_mp.append(np.max(R_maxprod[:, k]))
-
-    x = np.arange(len(candidates))
-    width = 0.35
-
-    plt.figure(figsize=(9, 4.6))
-    plt.bar(x - width / 2, best_scores_mm, width, label="max-min", color="#2E7D32")
-    plt.bar(x + width / 2, best_scores_mp, width, label="max-prod", color="#1976D2")
-
-    for i in range(len(candidates)):
-        plt.text(
-            x[i] - width / 2, best_scores_mm[i] + 0.02,
-            f"{best_scores_mm[i]:.2f}", ha="center", fontsize=9
-        )
-        plt.text(
-            x[i] + width / 2, best_scores_mp[i] + 0.02,
-            f"{best_scores_mp[i]:.2f}", ha="center", fontsize=9
-        )
-
-    plt.xticks(x, candidates)
-    plt.ylim(0, 1.05)
-    plt.ylabel("Найвищий ступінь відповідності")
-    plt.title("Порівняння максимальних оцінок претендентів (max-min vs max-prod)")
-    plt.grid(axis="y", linestyle="--", alpha=0.5)
-    plt.legend()
-    plt.tight_layout()
-
+    plt.tight_layout(rect=[0, 0, 1, 0.94])
     plt.show()
 
 
